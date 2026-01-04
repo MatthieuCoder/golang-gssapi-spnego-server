@@ -1,0 +1,4 @@
+github.com/golang-auth/go-gssapi-c v0.1.1 h1:E/+adgrzZ9Qu+uw7qsaI3O+m+ykwuJmqmTv+oXUP09Q=
+github.com/golang-auth/go-gssapi-c v0.1.1/go.mod h1:3EUnGdNVUf9BDhbGudGWNQi9K0TpVJZz1S4+b78bqeQ=
+github.com/golang-auth/go-gssapi/v3 v3.0.0-beta6 h1:5JlTrgG+sdgoti6USPAfdsqr06OGoiMzoiaVeSYhpIE=
+github.com/golang-auth/go-gssapi/v3 v3.0.0-beta6/go.mod h1:2G8ctTHymxcU/f0Z7osi/bzm9oB6skfwxMSJXNipums=
